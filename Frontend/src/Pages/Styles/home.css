@@ -1,0 +1,43 @@
+/* Hero Section */
+.hero-section {
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Designer Card */
+.designer-card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.designer-card {
+  transition: transform 0.3s ease;
+}
+
+.designer-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Categories */
+.category-box {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.category-box:hover {
+  background-color: #111827;
+  color: white;
+  cursor: pointer;
+}
+
+/* CTA Section */
+.cta-section {
+  background-color: #111827;
+}

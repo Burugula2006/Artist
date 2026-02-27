@@ -1,0 +1,22 @@
+.profile-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.ChangePhotoBtn {
+  margin-top: 15px;
+  padding: 8px 16px;
+  width: 140px;
+  font-size: 14px;
+  color: #fff;
+  background-color: #6c6d6d; /* Bootstrap primary color */
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.ChangePhotoBtn:hover {
+  background-color: #0b5ed7;
+}

@@ -1,0 +1,8 @@
+.footer-link:hover {
+  color: #ffffff !important;
+  transition: 0.3s ease;
+}
+
+footer {
+  letter-spacing: 0.5px;
+}

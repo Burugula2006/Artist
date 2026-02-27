@@ -1,0 +1,123 @@
+/* ===== NAVBAR BASE ===== */
+
+.navbar {
+  padding: 16px 0;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Brand / Logo */
+.navbar-brand {
+  font-weight: 600;
+  font-size: 22px;
+  color: #111827 !important;
+  letter-spacing: 0.5px;
+}
+
+/* ===== NAV LINKS ===== */
+
+.navbar .nav-link {
+  position: relative;
+  font-size: 15px;
+  font-weight: 500;
+  color: #374151 !important;
+  margin: 0 12px;
+  padding-bottom: 6px;
+  transition: color 0.3s ease;
+}
+
+/* Hover Effect */
+.navbar .nav-link:hover {
+  color: #111827 !important;
+}
+
+/* Remove Bootstrap default active background */
+.navbar .nav-link.active {
+  background-color: transparent !important;
+  color: #111827 !important;
+  font-weight: 600;
+}
+
+/* ===== ANIMATED UNDERLINE ===== */
+
+/* Hidden underline */
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #111827;
+  transition: width 0.3s ease;
+}
+
+/* Show underline when active */
+.navbar .nav-link.active::after {
+  width: 100%;
+}
+
+/* Optional: underline on hover */
+.navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+/* ===== LOGIN BUTTON ===== */
+
+.navbar .btn-outline-dark {
+  border-radius: 6px;
+  padding: 6px 14px;
+  transition: all 0.3s ease;
+}
+
+.navbar .btn-outline-dark:hover {
+  background-color: #111827;
+  color: #ffffff !important;
+}
+
+.profile-wrapper {
+  position: relative;
+  margin-top : 4px;
+  margin-right : 14px;
+}
+
+.profile-pic {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dropdown-box {
+  position: absolute;
+  top: 100%;        /* directly below icon */
+  right: -50px;         /* align with right edge of icon */
+  margin-top: 8px;  /* small gap */
+  min-width: 180px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  padding: 8px 0;
+  z-index: 800;
+}
+.dropdown-item {
+  padding: 10px 15px;
+  margin: 0;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #f3f4f6;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

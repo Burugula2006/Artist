@@ -1,0 +1,15 @@
+.profile-img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+}
+
+.portfolio-img {
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-img:hover {
+  transform: scale(1.05);
+}
